@@ -1,0 +1,4 @@
+/platform-doctor
+platform-doctor-report.*
+*.test
+coverage.out
